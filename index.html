@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Centralized Supplier Management System</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Login Screen -->
+  <div id="login-screen" class="login-screen">
+    <div class="login-card">
+      <div class="login-logo">CS</div>
+      <h1>Centralized Supplier Management System</h1>
+      <p class="tagline">Manage Orders, Inventory, Deliveries, Customers, and Payments in One Dashboard</p>
+      <form class="login-form" id="login-form" onsubmit="return false;">
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" value="demo@premiersupply.com" placeholder="Enter your email">
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" value="demo1234" placeholder="Enter your password">
+        </div>
+        <button type="button" class="btn btn-primary" id="demo-login-btn">Demo Login</button>
+      </form>
+      <p class="login-demo-note">This is a frontend demo. Click Demo Login to explore the system.</p>
+    </div>
+  </div>
+
+  <!-- Main Application -->
+  <div id="app" class="app-layout hidden">
+    <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="sidebar-brand">
+          <div class="sidebar-brand-icon">CS</div>
+          <div class="sidebar-brand-text">
+            <h2>CSMS</h2>
+            <span>Supplier Portal</span>
+          </div>
+        </div>
+      </div>
+      <nav class="sidebar-nav" id="sidebar-nav"></nav>
+      <div class="sidebar-footer">
+        <div class="sidebar-user">
+          <div class="sidebar-user-avatar">JR</div>
+          <div class="sidebar-user-info">
+            <div class="name">John Richardson</div>
+            <div class="role">Owner</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-content">
+      <header class="top-header">
+        <div class="header-left">
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+          </button>
+          <h1 class="page-title" id="page-title">Dashboard</h1>
+        </div>
+        <div class="header-right">
+          <div class="search-box" id="global-search-box">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="global-search" placeholder="Search...">
+          </div>
+        </div>
+      </header>
+      <main class="page-content" id="page-content"></main>
+    </div>
+  </div>
+
+  <div class="toast-container" id="toast-container"></div>
+  <div id="modal-root"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
